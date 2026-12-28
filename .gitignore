@@ -1,0 +1,13 @@
+data/
+node_modules/
+.DS_Store
+.env*
+*.log
+*.pem
+*.key
+*.pdf
+*.pptx
+*.docx
+*.ipynb
+moodle.json
+settings.json
